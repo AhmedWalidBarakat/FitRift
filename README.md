@@ -9,11 +9,11 @@
 ![Groq](https://img.shields.io/badge/Groq-LLM-DC2626?style=for-the-badge)
 ![License](https://img.shields.io/badge/license-MIT-D4AF37?style=for-the-badge)
 
-**[▶ Watch the demo video](assets/fitrift-demo.mp4)**: a guest session logging two workouts, then the Rank page, the Ascension Path and the Quest Board.
+**[▶ Watch the demo video](https://ahmedwalidbarakat.github.io/Portfolio-Ahmed/fitrift-demo.mp4)**: a guest session logging two workouts, then the Rank page, the Ascension Path and the Quest Board.
 
 > FitRift was built and hosted on free tiers (Vercel, Render and Supabase). The live site is no longer running, so the video above shows it in action. You can still run it yourself with the setup steps below.
 
-[![FitRift screenshot](assets/screenshot.png)](assets/fitrift-demo.mp4)
+[![FitRift screenshot](assets/screenshot.png)](https://ahmedwalidbarakat.github.io/Portfolio-Ahmed/fitrift-demo.mp4)
 
 ## Why
 
