@@ -1,13 +1,13 @@
-# ⚔️ FitRift
+# FitRift
 
 **A bodyweight fitness RPG website, inspired by my own love of working out and gaming growing up. Tell it what you trained in plain English, and watch your Hunter rank climb from E to S.**
 
-![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/React-Vite-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-ORM-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-LLM-DC2626?style=for-the-badge)
-![License](https://img.shields.io/badge/license-MIT-D4AF37?style=for-the-badge)
+![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=flat-square&logo=node.js&logoColor=white)
+![React](https://img.shields.io/badge/React-Vite-61DAFB?style=flat-square&logo=react&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-ORM-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-LLM-DC2626?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-D4AF37?style=flat-square)
 
 **[▶ Watch the demo video](https://ahmedwalidbarakat.github.io/Portfolio-Ahmed/fitrift-demo.mp4)**: a guest session logging two workouts, then the Rank page, the Ascension Path and the Quest Board.
 
